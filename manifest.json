@@ -1,0 +1,63 @@
+{
+  "name": "Guided NZ Tours & Transfers",
+  "short_name": "Guided NZ",
+  "description": "Private tours and transfers in Queenstown, New Zealand",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f2d5e",
+  "theme_color": "#0f2d5e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-NZ",
+  "categories": ["travel", "tourism"],
+  "icons": [
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/favicon-32_26f70f70.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/apple-touch-icon_e0825831.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/icon-192_bbb758c9.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/icon-512_9ad747ea.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book a Tour",
+      "short_name": "Book",
+      "description": "Browse and book tours",
+      "url": "/services/tours",
+      "icons": [
+        {
+          "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/icon-192_bbb758c9.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Book a Transfer",
+      "short_name": "Transfer",
+      "description": "Book an airport or private transfer",
+      "url": "/services/transfers",
+      "icons": [
+        {
+          "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663468633220/i2KH48TpErwsMfDuBk5mxu/icon-192_bbb758c9.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

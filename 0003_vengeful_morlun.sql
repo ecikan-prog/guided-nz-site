@@ -1,0 +1,1 @@
+ALTER TABLE `tours` MODIFY COLUMN `duration` float NOT NULL;
